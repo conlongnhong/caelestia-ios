@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caelestia iOS — Sileo &amp; Zebra Rootless Repo</title>
+  <link rel="icon" type="image/png" href="./CydiaIcon.png" />
+  <style>
+    :root {
+      --bg: #0f111a;
+      --card: rgba(24, 28, 42, 0.86);
+      --border: rgba(122, 162, 247, 0.22);
+      --accent: #7aa2f7;
+      --accent-2: #bb9af7;
+      --text: #e6eaf6;
+      --muted: #9aa5ce;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1b2238 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding: 32px 16px 64px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .hero {
+      text-align: center;
+      padding: 32px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      backdrop-filter: blur(16px);
+      margin-bottom: 24px;
+    }
+    .hero img.icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 8px; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); max-width: 580px; margin: 0 auto 24px; }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      font-size: 0.96rem;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.94; }
+    .btn-sileo { background: linear-gradient(135deg, #2ac3de, #7aa2f7); color: #0b0e14; }
+    .btn-zebra { background: linear-gradient(135deg, #bb9af7, #7aa2f7); color: #0b0e14; }
+    .btn-deb { background: rgba(122, 162, 247, 0.14); color: var(--accent); border: 1px solid var(--border); }
+    .repo-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(10, 12, 20, 0.72);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.88rem;
+      color: var(--accent);
+      word-break: break-all;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: 1.05fr 0.95fr; align-items: start; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+    }
+    .card h2 { font-size: 1.22rem; margin-bottom: 14px; color: var(--accent); }
+    .card ul { padding-left: 18px; color: var(--text); }
+    .card li { margin-bottom: 10px; }
+    .preview-img {
+      width: 100%;
+      border-radius: 16px;
+      display: block;
+      border: 1px solid var(--border);
+    }
+    .donate {
+      margin-top: 24px;
+      text-align: center;
+    }
+    .donate img {
+      max-width: 280px;
+      width: 100%;
+      border-radius: 16px;
+      margin: 14px auto;
+      display: block;
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <img class="icon" src="./CydiaIcon.png" alt="Caelestia iOS Icon" />
+      <h1>Caelestia Shell cho iOS</h1>
+      <p class="subtitle">
+        Giao diện desktop shell Caelestia &amp; Lock Screen (Material You) Việt hóa dành cho iPhone Jailbreak Rootless (iOS 15.0+).
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-sileo" href="sileo://source/https://conlongnhong.github.io/caelestia-ios/">Thêm vào Sileo</a>
+        <a class="btn btn-zebra" href="zbra://sources/add/https://conlongnhong.github.io/caelestia-ios/">Thêm vào Zebra</a>
+        <a class="btn btn-deb" href="./debs/CaelestiaShell_4.4.0_rootless.deb">Tải .deb (v4.4.0)</a>
+      </div>
+      <div class="repo-box">https://conlongnhong.github.io/caelestia-ios/</div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Tính năng nổi bật (v4.4.0)</h2>
+        <ul>
+          <li><strong>Sidebar &amp; 4 Workspace:</strong> Vuốt chuyển không gian làm việc, App Launcher, khóa xoay, đèn pin, trạng thái pin và menu nguồn.</li>
+          <li><strong>Widget &amp; Media Pill:</strong> Đồng hồ lớn kèm lịch tiếng Việt, điều khiển nhạc và dải sóng âm visualizer.</li>
+          <li><strong>Màn hình khóa Material You:</strong> Vòng/thanh theo dõi CPU, RAM, bộ nhớ, pin cùng tích hợp <code>fastfetch</code>.</li>
+          <li><strong>Xoay dọc &amp; ngang 16:9:</strong> Tương thích cả Portrait và Landscape không vỡ bố cục.</li>
+          <li><strong>Siêu mượt trên cả chip A9:</strong> Sửa rò rỉ Mach port, 0% GPU blur khi nghỉ, tự ẩn hoàn toàn overlay khi vào TikTok hoặc Game.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Hình ảnh thực tế</h2>
+        <img class="preview-img" src="./assets/preview/iphone-caelestia.jpg" alt="Caelestia Shell chạy trên iPhone Jailbreak" />
+      </section>
+    </div>
+
+    <section class="card donate">
+      <h2>☕ Donate cà phê</h2>
+      <p style="color: var(--muted);">Nếu dự án hữu ích với bạn, hãy ủng hộ mình một ly cà phê để tiếp tục phát triển.</p>
+      <img src="./assets/donate/momo-qr.jpg" alt="QR MoMo Nguyễn Nam Dương" />
+      <p><strong>Nguyễn Nam Dương</strong> — MoMo / VietQR / Napas 247</p>
+    </section>
+
+    <footer>
+      Phát triển bởi <a href="https://github.com/conlongnhong">@conlongnhong</a> •
+      <a href="https://github.com/conlongnhong/caelestia-ios">Xem mã nguồn &amp; hướng dẫn trên GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>

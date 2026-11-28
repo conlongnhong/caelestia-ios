@@ -1,0 +1,85 @@
+{
+  "minVersion": "0.4",
+  "headerImage": "https://conlongnhong.github.io/caelestia-ios/assets/preview/iphone-caelestia.jpg",
+  "tintColor": "#7aa2f7",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Chi tiết",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Giao diện Caelestia Shell & Lock Screen chuẩn mực trên iOS Rootless",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 14,
+          "itemSize": "{210, 280}",
+          "screenshots": [
+            {
+              "url": "https://conlongnhong.github.io/caelestia-ios/assets/preview/iphone-caelestia.jpg",
+              "accessibilityText": "Caelestia Shell chạy thực tế trên iPhone Jailbreak"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Caelestia Shell & Lock (v4.4.0)** mang trải nghiệm desktop shell Caelestia (Hyprland / Material You) lên thẳng SpringBoard của iPhone đã jailbreak rootless.\n\n### Tính năng nổi bật\n- **Thanh Sidebar & Workspace:** Chuyển nhanh 4 Workspace bằng thao tác vuốt mượt, mở App Launcher, khóa xoay, đèn pin, trạng thái pin và menu nguồn.\n- **Desktop & Màn hình khóa đồng bộ:** Đồng hồ lớn kèm lịch tiếng Việt, Media Pill điều khiển nhạc + sóng âm visualizer, thẻ tài nguyên M3 (CPU, RAM, bộ nhớ, pin) và `fastfetch`.\n- **Hỗ trợ dọc & ngang (16:9):** Tự động thích ứng bố cục Portrait và Landscape không lỗi khung hình.\n- **Tối ưu hiệu năng sâu (kể cả chip A9):** Đã xử lý triệt để rò rỉ Mach port, 0% GPU blur khi nghỉ và tự động ẩn hoàn toàn lớp phủ khi vào ứng dụng toàn màn hình (TikTok, YouTube, Game)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Thông tin gói"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "4.4.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kiến trúc",
+          "text": "iphoneos-arm64 (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Yêu cầu hệ thống",
+          "text": "iOS 15.0+, ElleKit, fish"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "Nguyễn Nam Dương (@conlongnhong)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn & Hướng dẫn trên GitHub",
+          "action": "https://github.com/conlongnhong/caelestia-ios",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "tabname": "Nhật ký",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Phiên bản 4.4.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Remake chuẩn Caelestia Shell & Lock hỗ trợ cả màn hình dọc (Portrait) và xoay ngang 16:9 (Landscape).\n- Sửa triệt để lỗi rò rỉ Mach port, tối ưu RAM/CPU chạy siêu mượt trên cả thiết bị chip A9.\n- Tự động ẩn hoàn toàn overlay khi mở TikTok, xem video hoặc chơi Game.\n- Đưa mức tải GPU blur về 0% ở trạng thái nghỉ.\n- Bổ sung thao tác vuốt thanh Workspace mượt mà và tích hợp `caelestia-fetch` (`fastfetch`)."
+        }
+      ]
+    }
+  ]
+}

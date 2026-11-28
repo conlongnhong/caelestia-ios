@@ -1,0 +1,29 @@
+Origin: Caelestia iOS
+Label: Caelestia iOS
+Suite: stable
+Version: 1.0
+Codename: ios
+Date: Sat, 28 Nov 2026 13:46:49 +0000
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Caelestia Shell & Lock cho iOS Jailbreak (Rootless) - Viet hoa va toi uu boi conlongnhong
+MD5Sum:
+ 904a9810372513d50455f775fd7ad559 994 Packages
+ ce5e490b5aa3f6a02aee858225d3b412 660 Packages.gz
+ 4feb472ed6870e55d4f12baf860c19de 725 Packages.bz2
+ 3f738d3f7a19730a3fe53cf0c7159eca 740 Packages.xz
+SHA1:
+ af35243e7a76a4960774db8635d51064d4681e89 994 Packages
+ f7c57a7eeb8123d628c00f43baf032505d6ed081 660 Packages.gz
+ b8490b6a0c5dd576ff9c797b3f8c96db1b2ac420 725 Packages.bz2
+ 5724d0233f0c505b58f63e68708f62121d7af1d2 740 Packages.xz
+SHA256:
+ 312081bb02c8560cb03bf397815635eb355f01d0602a6ee749837a5a70088472 994 Packages
+ 70290ec20e39b656e16ff8c8ffa525ad7a89beae0797b6e97a29c95e13054850 660 Packages.gz
+ 3b3c197c1b4b1f67ddf12455047b26d99069eb9f24ab92f93d55c2846d79b8f4 725 Packages.bz2
+ 508f71b975e3451039e53455265f1f90d5f2832a96b97f21e2b98dc3e7dc5180 740 Packages.xz
+SHA512:
+ 35ecf18f8fb5d279a7535b68a539f63b8f8d51cbd0aa4a525b131aab751da4878d1ba44e41e19a3aec60917a5a8c9e664de75cf4bfdb1ee0567f9104f906b8b0 994 Packages
+ 75e92d534884c5c923e2c1028b4b3f831c69cf4f2da109947f246a2887ef384c4247463e17eeceff354def019cd7ce7d139d168f5ce7fea908596a80502886c4 660 Packages.gz
+ cfbb48ab2431ceb694f1ac0d628fd89f873f34cb8edfdee7c1bf2d864b2a2c94a7a59e0b334ee5583ef82a73307f999c3d6b87d30bb4b26898915fa18f9b2cd3 725 Packages.bz2
+ 8fc93ad638a8ed5552b2b64931af0f613bedefcee3641dfb8374f7c38005eb5ef26199d1f3f8d0377057726a65c0f625036aa48f881a9bb907fea015f5f4e227 740 Packages.xz

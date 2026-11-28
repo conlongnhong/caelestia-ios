@@ -1,0 +1,17 @@
+Package: com.local.caelestiashell
+Name: Caelestia Shell & Lock (Authentic Portrait + Landscape)
+Version: 4.4.0
+Architecture: iphoneos-arm64
+Maintainer: LocalDev
+Author: LocalDev
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit, fish
+Description: Remake chuan Caelestia Shell v4.4 Sieu Muot (Sua ro ri Mach port, toi uu RAM/CPU A9, khong loi xoay hinh, an hoan toan overlay khi vao TikTok/Game, 0% GPU blur luc nghi, vuot thanh Workspace + xoay ngang 16:9).
+Filename: debs/CaelestiaShell_4.4.0_rootless.deb
+Size: 620488
+MD5sum: c142cdad9f28084f88b390b8fe29042c
+SHA1: 9dab6041d49dd0e2f91bb2b254883f89e088a0b1
+SHA256: 914aae6c149cfa830c64ec4e1e63ff46e46d7a6a38fedf7530736df106e10932
+SHA512: 12fa496c8705cd1b42cef5ca871162c15fb6a22554ff4b2c774bf67793c8af175f84f197a1651dd69742f10cf9b79961ae1329310d07ea11d12bb567c06b08fb
+Icon: https://conlongnhong.github.io/caelestia-ios/CydiaIcon.png
+SileoDepiction: https://conlongnhong.github.io/caelestia-ios/depictions/com.local.caelestiashell/sileo.json
